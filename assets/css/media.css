@@ -1,0 +1,493 @@
+@media (min-width: 568px) {
+  .header-details {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .header-details button {
+    display: flex;
+    padding: 15px 18px;
+    background-color: #c5a461;
+    color: #5d666f;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 700;
+    transition: 0.5s;
+  }
+
+  .header-details button:hover {
+    background-color: #ffffff;
+    color: #c5a461;
+  }
+
+  .testimonial-text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+  }
+}
+
+@media (min-width: 768px) {
+  .insurance-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ------------hard-part------------ */
+
+  .main-img {
+    max-width: 500px;
+    /* margin-left: 50px; */
+  }
+  .animation-img {
+    display: block;
+    left: -3rem;
+    bottom: 2rem;
+  }
+
+  .clients-logos {
+    max-width: 400px;
+    margin: auto;
+  }
+
+  .experience {
+    display: block;
+    right: -3rem;
+  }
+  /* .animation-img {
+    max-width: 300px;
+    position: absolute;
+    animation: float 6s ease-in-out infinite;
+  } */
+
+  /* .texts{
+    max-width: 500px;
+  } */
+
+  .leader-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    place-items: center;
+  }
+
+  /* .card{
+    border: 1px solid red;
+    width: 100%;
+  } */
+
+  /* .card img{
+    width: 100%;
+  } */
+
+  .testimonial-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+  .contact-list{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+  .mail{
+    order: 3;
+  }
+  .location{
+    order: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  header {
+    max-width: 100%;
+    padding: 0;
+
+    position: relative;
+    z-index: 11;
+  }
+  .header-top-container {
+    display: flex;
+    background-color: #c5a461;
+    padding: 10px 0;
+  }
+
+  .header-top-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+  }
+
+  .contact {
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    font-family: "DM Sans", sans-serif;
+  }
+
+  .contact p {
+    display: flex;
+    align-items: center;
+  }
+
+  .contact a {
+    color: #ffffff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  .communication {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .mail a {
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .phone a {
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .header-container {
+    max-width: 90%;
+    margin: auto;
+    margin-top: 20px;
+  }
+
+  .logo {
+    width: 150px;
+  }
+
+  .header-details {
+    gap: 40px;
+  }
+
+  .header-details ul {
+    display: flex;
+    gap: 20px;
+    font-family: "DM Sans", sans-serif;
+  }
+
+  .header-details ul li {
+    list-style: none;
+    margin-right: 30px;
+  }
+
+  .header-details ul li a {
+    text-decoration: none;
+    color: #5d666f;
+    font-weight: 900;
+    font-size: 22px;
+  }
+
+  /* -------------hero---------------- */
+
+  body {
+    background-image: url(../img/herobg.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 500px;
+  }
+
+  main {
+    /* background-image: url(../img/bg-shape.webp); */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* height: 310px; */
+
+    /* border: 1px solid red; */
+    /* max-width: 90%; */
+    margin: auto;
+  }
+
+  .begraund-effect {
+    background: url(../img/bg-shape.webp) center/cover no-repeat;
+    height: 700px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+  }
+
+  .hero {
+    max-width: 600px;
+    text-align: center;
+    margin: 5rem auto;
+    position: relative;
+  }
+
+  .hero-text h3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: #3b3b3bd0;
+    font-weight: 400;
+    font-size: 20px;
+  }
+
+  .hero-text h1 {
+    color: #3b3b3b;
+    font-weight: 700;
+    font-size: 55px;
+    margin: 1rem 0;
+    font-family: "DM Sans", serif;
+  }
+
+  .hero-text p {
+    color: #3b3b3b8e;
+    font-weight: 400;
+    font-size: 15px;
+  }
+
+  /* -------------keyframe-image---------------- */
+
+  .keyframe-image {
+    margin: 4rem 0;
+    animation: keyframe-image 30s linear infinite;
+  }
+
+  .keyframe-image img {
+    max-width: 400px;
+  }
+
+  /* -------------clients-connection---------------- */
+
+  .connection {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .date,
+  .value {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  /* ------------hard-part------------ */
+
+  .hard-part {
+    display: flex;
+    flex-direction: row;
+    gap: 5rem;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .experience {
+    margin-left: 380px;
+  }
+
+  .experience h1 {
+    font-size: 50px;
+  }
+
+  .main-img {
+    max-width: 400px;
+  }
+  .texts {
+    max-width: 50%;
+  }
+
+  .title h1 {
+    font-size: 40px;
+  }
+
+  .call-us {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+  }
+
+  .phone-number {
+    gap: 2rem;
+    align-items: center;
+  }
+
+  /* ---------------companies------------------ */
+
+  /* .companies {
+    max-width: 1200px;
+  } */
+
+  /* .clients-logos {
+    justify-content: space-between;
+    gap: 60px;
+    max-width: 1200px;
+    } */
+
+  .clients-logos {
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center !important;
+  }
+
+  .clients-logos img {
+    height: 40px;
+  }
+
+  .testimonial-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sign-up {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 60px;
+    text-align: start;
+  }
+
+  .sign-up-text h1 {
+    /* font-size: 36px; */
+    margin-bottom: 0px;
+  }
+
+  .placeholder-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+    position: relative;
+  }
+
+  .placeholder-btn input {
+    width: 450px;
+    padding: 20px 20px;
+  }
+
+  /* .placeholder-btn input {
+    width: 800px;
+    padding: 20px 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+
+
+    border: 3px solid red;
+  } */
+
+  .placeholder-btn button {
+    padding: 14px 34px;
+    background: #d6b36a;
+    position: absolute;
+    top: 6.5px;
+    right: 10px;
+  }
+}
+
+@media (min-width: 1300px) {
+  .connection,
+  .insurance-grid,
+  .hard-part,
+  .leaders,
+  .sign-up,
+  .testimonial-container {
+    max-width: 1200px;
+  }
+
+  .main-img {
+    max-width: 500px;
+  }
+  .date,
+  .value {
+    background-color: #fef2e3;
+    padding: 3rem 2.5rem;
+    border-radius: 8px;
+  }
+
+  .date h1,
+  .value h1 {
+    font-size: 45px;
+  }
+
+  .clients-logos {
+    max-width: 1000px;
+  }
+
+  .leader-cards {
+    display: flex;
+    flex-direction: row;
+  }
+
+
+
+  .sign-up{
+    background: linear-gradient(#000000a2, #000000b4), url(../img/sign-up.webp) center/cover;
+    padding: 35px 60px;
+
+  }
+
+
+
+  .placeholder-btn input {
+    width: 500px;
+    padding: 20px 20px;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-direction: row;
+    max-width: 1200px;
+    gap: 20px;
+    /* align-items: center; */
+    justify-content: space-between;
+  }
+
+  .services{
+    width: 400px;
+  }
+  .services, .contact-us {
+    margin-top: 0;
+  }
+
+  .services ul li a{
+    display: flex;
+    align-items: center;
+  }
+
+  .copyright{
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .copyright p {
+    margin-top: 0;
+  }
+
+
+}
